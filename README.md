@@ -4,7 +4,7 @@
 
 This fork includes developments from other SVT-AV1 versions - see [Acknowledgements](#Acknowledgements) for more info.  
 
-The Legacy variant aims to bring the encoder availability for systems with older CPUs (AMD Bulldozer/Piledriver/Steamroller/Excavator-based pre-Ryzen CPUs like FX, some A-series APUs and Intel Core 1st gen Nehalem/Westmere pre-Haswell CPUs for example, including the low-power architectures such as Jaguar/Puma or Silvermont/Airmont.)
+The Legacy variant aims to bring the encoder availability for systems with older CPUs (AMD Bulldozer/Piledriver/Steamroller/Excavator-based pre-Ryzen CPUs like FX, some A-series APUs and Intel Core from 1st to 3rd gen pre-Haswell CPUs for example, including the low-power architectures such as Jaguar/Puma or Silvermont/Airmont.)
 
 ### Usage
 

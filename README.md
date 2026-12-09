@@ -4,6 +4,8 @@
 
 This fork includes developments from other SVT-AV1 versions - see [Acknowledgements](#Acknowledgements) for more info.  
 
+The Legacy variant aims to bring the encoder availability for systems with older CPUs (AMD Bulldozer/Piledriver/Steamroller/Excavator-based pre-Ryzen CPUs like FX, some A-series APUs and Intel Core 1st gen Nehalem/Westmere pre-Haswell CPUs for example, including the low-power architectures such as Jaguar/Puma or Silvermont/Airmont.)
+
 ### Usage
 
 We've incorporated all 5fish/SVT-AV1 features for 2D content into 4 simple parameters below.  
